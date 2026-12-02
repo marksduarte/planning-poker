@@ -1,0 +1,28 @@
+{
+  "name": "poker-plain",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "dev:emulator": "VITE_FIREBASE_EMULATOR=true vite",
+    "emulators": "firebase emulators:start --only auth,database --project demo-poker-plain"
+  },
+  "dependencies": {
+    "firebase": "^11.10.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "firebase-tools": "^15.37.0",
+    "typescript": "~5.7",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
+  }
+}
