@@ -1,7 +1,7 @@
 // Cole aqui a configuração do seu projeto Firebase
 // (Console do Firebase > Configurações do projeto > Seus apps > App da Web > Configuração do SDK).
 // Esses valores não são segredos: a proteção dos dados vem das regras em database.rules.json.
-const firebaseConfig = {
+export const firebaseConfig = {
   apiKey: "AIzaSyCi6L1eHCmD5DoasxQZnYzu2nwEsgWR7mA",
   authDomain: "planning-poker-ftn.firebaseapp.com",
   databaseURL: "https://planning-poker-ftn-default-rtdb.firebaseio.com",
