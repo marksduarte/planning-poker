@@ -31,7 +31,7 @@ Planning poker para estimar em story points as histórias da sprint, em tempo re
    Ou, com a CLI: `npx firebase deploy --only database --project <seu-projeto>`.
 5. **Configurações do projeto → Seus apps →** adicione um **App da Web** e copie o objeto `firebaseConfig` para [`src/firebase-config.ts`](src/firebase-config.ts), substituindo os `COLE_AQUI`.
    Esses valores não são segredos: a proteção vem das regras do banco.
-6. **Authentication → Configurações → Domínios autorizados:** adicione `<seu-usuario>.github.io`.
+6. **Authentication → Configurações → Domínios autorizados:** adicione o domínio onde o app roda, como `<seu-usuario>.github.io` ou o seu domínio próprio (por exemplo, `marksduarte.dev`).
 
 Enquanto a configuração não for preenchida, o app mostra uma tela explicando o que falta.
 
@@ -39,7 +39,9 @@ Enquanto a configuração não for preenchida, o app mostra uma tela explicando 
 
 1. No repositório: **Settings → Pages → Build and deployment → Source:** selecione **GitHub Actions**.
 2. Todo push na `main` roda os testes, gera o build e publica (veja [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)).
-3. O endereço fica em `https://<seu-usuario>.github.io/<nome-do-repo>/`.
+3. O endereço fica em `https://<seu-usuario>.github.io/<nome-do-repo>/`. Se a sua conta usa domínio próprio no GitHub Pages, ele vira `https://<seu-dominio>/<nome-do-repo>/` (este projeto: <https://marksduarte.dev/planning-poker/>).
+
+> Se o navegador tentar baixar `/src/main.tsx` e der 404, o Pages está publicando o código-fonte direto da branch, sem o build. Corrija em **Settings → Pages → Source → GitHub Actions**.
 
 O build usa `base: './'` e rotas por hash. Por isso funciona com qualquer nome de repositório, e dar F5 dentro de uma sala nunca dá 404.
 
