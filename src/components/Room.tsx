@@ -39,9 +39,9 @@ export default function Room({ roomId, uid }: Props) {
   }, [joined, room]);
 
   useEffect(() => {
-    document.title = `Sala ${roomId} · Poker Plain`;
+    document.title = `Sala ${roomId} · Poker Pain`;
     return () => {
-      document.title = 'Poker Plain';
+      document.title = 'Poker Pain';
     };
   }, [roomId]);
 
@@ -113,7 +113,7 @@ export default function Room({ roomId, uid }: Props) {
   return (
     <div className="app">
       <header className="topbar">
-        <button className="brand" onClick={goHome} title="Início">🃏 Poker Plain</button>
+        <button className="brand" onClick={goHome} title="Início">🃏 Poker Pain</button>
         <div className="room-code">
           <span className="muted">Sala</span>
           <strong>{roomId}</strong>

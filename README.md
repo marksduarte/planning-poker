@@ -1,4 +1,4 @@
-# 🃏 Poker Plain
+# 🃏 Poker Pain
 
 Planning poker para estimar em story points as histórias da sprint, em tempo real, com o estado compartilhado entre todos os participantes da sala.
 
