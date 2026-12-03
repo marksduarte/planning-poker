@@ -2,7 +2,7 @@ export default function SetupNotice() {
   return (
     <main className="center-page">
       <div className="panel narrow">
-        <h1>🃏 Poker Plain</h1>
+        <h1>🃏 Poker Pain</h1>
         <p>
           Falta configurar o Firebase. Edite <code>src/firebase-config.ts</code> com a
           configuração do seu projeto e publique de novo.

@@ -36,8 +36,8 @@ export default function Home() {
           <span className="mini-card">5</span>
           <span className="mini-card tilt">8</span>
         </div>
-        <h1>Poker Plain</h1>
-        <p className="muted">Planning poker para estimar as histórias da sprint, em tempo real.</p>
+        <h1>Poker Pain</h1>
+        <p className="muted">Planning poker para estimar as histórias da sprint, em tempo real, com suor e lágrimas.</p>
 
         <button className="btn primary block" onClick={onCreate} disabled={busy}>
           {busy ? 'Criando…' : 'Criar sala'}
